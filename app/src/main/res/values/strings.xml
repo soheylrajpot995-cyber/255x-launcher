@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gesture_service_description">Lets gestures you assign in 2.55x Launcher open notifications, quick settings or recent apps, or lock the screen. It does not read the screen or collect data.</string>
+</resources>
