@@ -1,18 +1,8 @@
 # 2.55x Launcher 0.14
 
 ## Status
-**Not yet built into an APK or run on a phone.** No full Android SDK was available where it was written.
-
-Checked:
-- The app and unit test sources compile with Kotlin 2.2.20 against the Android 36 library, using the Compose
-  compiler plugin for Compose's calling rules. Compose and AndroidX were replaced by hand-written stand-ins, so
-  a wrong assumption about one of those signatures would only show up in the real build.
-- A second compile against the Android 8 (API 26) library was used to review newer Android calls for version guards.
-- 74 unit tests pass.
-- Saved-data loading, migration and backup round trip ran against a fake settings store.
-- Resources and manifest link with `aapt2` (against API 23).
-
-Not checked: the Gradle build and dependency download, the APK, the device tests, and everything on screen.
+The GitHub build passed on 31 December 2026: unit tests and debug APK (workflow run 52928755439).
+**Not yet tested on a phone**, and the device tests in `app/src/androidTest` have not been run.
 
 ## Build
 Android Studio (JDK 17, SDK 36), or `sh ./gradlew test assembleDebug`. Without Android Studio, push this folder
